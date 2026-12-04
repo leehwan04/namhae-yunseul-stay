@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFile,stat} from 'node:fs/promises';
+const pages=['index.html','rooms/index.html','rooms/sea/index.html','rooms/sunset/index.html','rooms/garden/index.html','guide/index.html','reservation/index.html','404.html'];
+for(const page of pages)test(page+' local links and images',async()=>{const html=await readFile('dist/'+page,'utf8');assert.match(html,/가상의 숙소/);assert.doesNotMatch(html,/neptuslab\.com|견적 문의|<form\b/);for(const m of html.matchAll(/(?:href|src)="(\/[^"#?]*)(?:[^" ]*)"/g)){let path=m[1];if(path.endsWith('/'))path+='index.html';await stat('dist'+path)}});
