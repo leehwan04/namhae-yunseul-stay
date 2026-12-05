@@ -5,14 +5,14 @@ export const photos={
     "page": "https://unsplash.com/photos/LPG4arfWvxg"
   },
   "sea-living": {
-    "id": "photo-1785962019614-ad3166482c9f",
-    "credit": "Sebastian Schuster",
-    "page": "https://unsplash.com/photos/PlRGFZKYxu0"
+    "id": "photo-1758448511320-05d7d28f4298",
+    "credit": "Aalo Lens",
+    "page": "https://unsplash.com/photos/Z30QQmCIppU"
   },
   "sea-bed": {
-    "id": "photo-1777017246552-8b0e36b92d52",
-    "credit": "Arthur Charles Pratt",
-    "page": "https://unsplash.com/photos/YR9CSC9K9Wc"
+    "id": "photo-1641133639375-f71c3c1220a1",
+    "credit": "Takafumi Yamashita",
+    "page": "https://unsplash.com/photos/OjX9PWvbarc"
   },
   "sea-terrace": {
     "id": "photo-1790276319800-1414b81f8dcf",
@@ -20,9 +20,9 @@ export const photos={
     "page": "https://unsplash.com/photos/IWU6ROePwJQ"
   },
   "sunset-living": {
-    "id": "photo-1781419044915-c729bde42f4c",
-    "credit": "Liosha Shyp",
-    "page": "https://unsplash.com/photos/0aVHC85U2aI"
+    "id": "photo-1778137736743-e649b1e954d3",
+    "credit": "Olga Serjantu",
+    "page": "https://unsplash.com/photos/HjQnxJgj9ms"
   },
   "sunset-bed": {
     "id": "photo-1779870458288-95fd59cd2c5b",
@@ -35,9 +35,9 @@ export const photos={
     "page": "https://unsplash.com/photos/IWU6ROePwJQ"
   },
   "garden-living": {
-    "id": "photo-1768609239318-6d7d1f4bc94c",
-    "credit": "rawkkim",
-    "page": "https://unsplash.com/photos/IJrfWHWvh5Y"
+    "id": "photo-1774199616762-31d947dc7d35",
+    "credit": "Clay Banks",
+    "page": "https://unsplash.com/photos/BOYGjCdPx9o"
   },
   "garden-bed": {
     "id": "photo-1782392229785-3bb7b73100de",
