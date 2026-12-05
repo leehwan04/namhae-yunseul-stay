@@ -19,3 +19,6 @@ Editorial split composition, bespoke sun-and-ripple mark, accessible room tabs a
 
 ## Portfolio edition
 `/case-study/` documents scope and limitations. Operator settings and mock estimates share a validated local model; no reservation transaction, payment or PII. Stock images remain concept references. Automated tests include quote validation and local state normalization.
+
+## Server-backed demo
+Preview-only Pages Functions and isolated D1 database. Explicit save creates a 24-hour workspace cookie (hashed identifier in D1); only validated structured demo rates/status/blocked dates are stored. No real bookings, PII fields, CMS text, or payment. Expired rows become inaccessible immediately and are cleaned on new workspace creation. Reset deletes the current server workspace. Browser-only mode remains functional. Production deployment disabled.
