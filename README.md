@@ -16,3 +16,6 @@ Git 연동 프로젝트 `namhae-yunseul-stay-preview`. main 운영 자동 배포
 
 ## Design v2
 Editorial split composition, bespoke sun-and-ripple mark, accessible room tabs and time-of-day image explorer. Existing reservation and operator demo logic preserved. Photos remain illustrative stock imagery.
+
+## Portfolio edition
+`/case-study/` documents scope and limitations. Operator settings and mock estimates share a validated local model; no reservation transaction, payment or PII. Stock images remain concept references. Automated tests include quote validation and local state normalization.
