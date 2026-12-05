@@ -13,3 +13,6 @@ Git 연동 프로젝트 `namhae-yunseul-stay-preview`. main 운영 자동 배포
 
 ## Showcase
 `/compare/` 객실 조건 비교, `/journey/` 체류 경험, `/studio/` 운영 체험. 운영 캘린더, 가상 요금, 예시 지표, 콘텐츠 편집은 로컬 저장소만 사용하며 실제 예약·결제·개인정보·서버 저장은 구현하지 않습니다. CMS 미리보기는 동일 브라우저에서만 적용됩니다.
+
+## Design v2
+Editorial split composition, bespoke sun-and-ripple mark, accessible room tabs and time-of-day image explorer. Existing reservation and operator demo logic preserved. Photos remain illustrative stock imagery.

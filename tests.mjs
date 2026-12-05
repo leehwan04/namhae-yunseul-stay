@@ -4,3 +4,5 @@ for(const page of pages)test(page+' local links and images',async()=>{const html
 
 test('operator demo is isolated and explicitly simulated',async()=>{const html=await readFile('dist/studio/index.html','utf8');assert.match(html,/가상의 숙소 운영 체험/);assert.match(html,/실제 예약 접수, 결제, 고객정보 수집이나 서버 저장은 이루어지지 않습니다/);assert.doesNotMatch(html,/<form\b/);for(const path of ['dist/studio.js','dist/studio.css'])await stat(path)});
 test('comparison and booking remain demo-only',async()=>{const html=await readFile('dist/compare/index.html','utf8');assert.equal((html.match(/data-compare-room=/g)||[]).length,3);assert.match(html,/실제 예약 가능 여부를 나타내지 않습니다/);const book=await readFile('dist/reservation/index.html','utf8');assert.match(book,/모의 체험 안내/);assert.match(book,/예약 요청 버튼은 제공하지 않습니다/)});
+
+test('editorial home contains working room tabs and time controls',async()=>{const h=await readFile('dist/index.html','utf8');assert.equal((h.match(/data-room-tab=/g)||[]).length,3);assert.equal((h.match(/role="tabpanel"/g)||[]).length,3);assert.equal((h.match(/data-time=/g)||[]).length,3);await stat('dist/assets/mark.svg')});
